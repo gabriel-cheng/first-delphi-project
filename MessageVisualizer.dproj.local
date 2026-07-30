@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/07/30 09:47:30.649,=C:\Gabriel\programming\Delphi\Unit1.pas</Transaction>
+    <Transaction>2026/07/30 09:51:54.486,C:\Gabriel\programming\Delphi\message-visualizer\UnitMessageVisualizer.pas=C:\Gabriel\programming\Delphi\Unit1.pas</Transaction>
+    <Transaction>2026/07/30 09:51:54.486,C:\Gabriel\programming\Delphi\message-visualizer\UnitMessageVisualizer.dfm=C:\Gabriel\programming\Delphi\Unit1.dfm</Transaction>
+    <Transaction>2026/07/30 09:53:14.963,C:\Gabriel\programming\Delphi\message-visualizer\MessageVisualizer.dproj=C:\Gabriel\programming\Delphi\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
